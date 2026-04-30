@@ -1,0 +1,2 @@
+DATABASE = "portfolyo.db"
+TOKEN = ""
